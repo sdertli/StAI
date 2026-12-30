@@ -1,5 +1,4 @@
 # Kılavuzu ve gizlilik sayfasını GitHub Pages'te yayınlar.
-# GitHub'ın hazır "pages build and deployment" işi kuyrukta takıldığı için bu akış kullanılıyor.
 name: Siteyi yayınla
 
 on:
@@ -18,9 +17,10 @@ permissions:
   pages: write
   id-token: write
 
+# Yeni iş, sıradakini iptal etmez; onun bitmesini bekler. true iken her elle başlatma bekleyişi sıfırlıyordu.
 concurrency:
   group: site
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   yayinla:
