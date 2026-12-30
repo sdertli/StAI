@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TTL user guide</title>
+    <link rel="icon" href="ttl.png" />
+    <link rel="stylesheet" href="kilavuz.css" />
+  </head>
+  <body>
+    <header>
+      <img src="ttl.png" alt="" width="36" height="36" />
+      <h1>How to use TTL</h1>
+      <select id="ui-language" aria-label="Language / Dil">
+        <option value="en">English</option>
+        <option value="tr">Türkçe</option>
+      </select>
+      <button id="open-options" class="quiet" type="button" hidden>Open settings</button>
+    </header>
+
+    <main>
+      <section class="player" aria-label="Animated walkthrough">
+        <div class="side">
+          <ol id="steps"></ol>
+          <div class="controls">
+            <button id="toggle" class="quiet" type="button">Pause</button>
+            <button id="replay" class="quiet" type="button">Replay this step</button>
+          </div>
+        </div>
+        <div id="stage" role="img" aria-label=""></div>
+      </section>
+
+      <section class="try">
+        <h2>Now you try</h2>
+        <p id="try-hint" role="status">Select the sentence below with your mouse.</p>
+        <blockquote id="try-text"></blockquote>
+      </section>
+
+      <section class="facts">
+        <h2>Good to know</h2>
+        <dl>
+          <dt>Account</dt>
+          <dd>You don't need an API key. TTL uses your own account on the AI site; if you are not signed in, it keeps your text and types it after you sign in.</dd>
+          <dt>Chrome's menu</dt>
+          <dd>Right-click again while TTL's menu is open, or hold Shift and right-click. When no text is selected, Chrome's menu opens as usual.</dd>
+          <dt>Privacy</dt>
+          <dd>The text you select is sent only when you choose an action, and only to the AI page you send it to. Your settings stay in this browser.</dd>
+          <dt>If a shortcut doesn't work</dt>
+          <dd>Another program may be using the same keys. You can change them in Settings, under Shortcuts.</dd>
+          <dt>To come back to this page</dt>
+          <dd>Use the User guide link in the left menu of the settings.</dd>
+        </dl>
+        <p class="version">This guide covers TTL 1.3.</p>
+      </section>
+    </main>
+    <script type="module" src="kilavuz.js"></script>
+  </body>
+</html>
