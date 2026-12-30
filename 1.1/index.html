@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TTL kullanım kılavuzu</title>
+    <link rel="icon" href="ttl.png" />
+    <link rel="stylesheet" href="kilavuz.css" />
+  </head>
+  <body>
+    <header>
+      <img src="ttl.png" alt="" width="36" height="36" />
+      <h1>TTL nasıl kullanılır?</h1>
+      <button id="open-options" class="quiet" type="button" hidden>Ayarları aç</button>
+    </header>
+
+    <main>
+      <section class="player" aria-label="Animasyonlu anlatım">
+        <div class="side">
+          <ol id="steps"></ol>
+          <div class="controls">
+            <button id="toggle" class="quiet" type="button">Duraklat</button>
+            <button id="replay" class="quiet" type="button">Bu adımı baştan oynat</button>
+          </div>
+        </div>
+        <div id="stage" role="img" aria-label=""></div>
+      </section>
+
+      <section class="try">
+        <h2>Şimdi sen dene</h2>
+        <p id="try-hint" role="status">Aşağıdaki cümleyi fareyle seç.</p>
+        <blockquote id="try-text"></blockquote>
+      </section>
+
+      <section class="facts">
+        <h2>Bilmen iyi olur</h2>
+        <dl>
+          <dt>Hesap</dt>
+          <dd>API anahtarı gerekmez. Yapay zekâ sitesinde açık olan kendi hesabın kullanılır; giriş yapmadıysan TTL metni bekletir, girişten sonra yazar.</dd>
+          <dt>Chrome'un menüsü</dt>
+          <dd>TTL menüsü açıkken yeniden sağ tıkla ya da Shift tuşuna basarak sağ tıkla. Metin seçili değilken zaten Chrome'un menüsü açılır.</dd>
+          <dt>Gizlilik</dt>
+          <dd>Seçtiğin metin yalnızca bir eylem seçtiğinde ve yalnızca gönderdiğin yapay zekâ sayfasına gider. Ayarların bu tarayıcıda durur.</dd>
+          <dt>Kısayol çalışmazsa</dt>
+          <dd>Başka bir program aynı tuşları kullanıyor olabilir. Ayarlar, Kısayollar bölümünden değiştirebilirsin.</dd>
+          <dt>Bu sayfaya dönmek için</dt>
+          <dd>Ayarların sol menüsünde Kullanım kılavuzu bağlantısı var.</dd>
+        </dl>
+        <p class="version">Bu kılavuz TTL 1.1 sürümünü anlatır.</p>
+      </section>
+    </main>
+    <script type="module" src="kilavuz.js"></script>
+  </body>
+</html>
