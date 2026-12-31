@@ -10,7 +10,7 @@ Send to AI is a Chrome extension, previously called TTL - Text to LLM. Select te
 
 **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/cfphfehgjibgbjaocpeddpncjihadcpj)
 
-[User guide](https://sdertli.github.io/StAI/1.4/) | [Privacy policy](https://zfdigital.com/ttl/gizlilik) | [Report a problem](https://github.com/sdertli/StAI/issues)
+[User guide](https://sdertli.github.io/StAI/1.4/) | [Privacy policy](https://sdertli.github.io/StAI/gizlilik/) | [Report a problem](https://github.com/sdertli/StAI/issues)
 
 ## How it works
 
@@ -71,7 +71,7 @@ Each action has a Chat setting: a new chat every time, a chat shared with your o
 - On first run it shows what information it uses and does nothing until you accept.
 - Access to all sites is optional. It is requested only for the menu on the first right-click, the selection bubble and action shortcuts.
 
-The full text is in the [privacy policy](https://zfdigital.com/ttl/gizlilik).
+The full text is in the [privacy policy](https://sdertli.github.io/StAI/gizlilik/).
 
 ## Language
 

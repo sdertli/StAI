@@ -10,7 +10,7 @@ Yapay Zekaya Gönder bir Chrome eklentisidir, eski adı TTL - Text to LLM. Herha
 
 **Kurulum:** [Chrome Web Mağazası](https://chromewebstore.google.com/detail/cfphfehgjibgbjaocpeddpncjihadcpj)
 
-[Kullanım kılavuzu](https://sdertli.github.io/StAI/1.4/) | [Gizlilik politikası](https://zfdigital.com/ttl/gizlilik) | [Sorun bildir](https://github.com/sdertli/StAI/issues)
+[Kullanım kılavuzu](https://sdertli.github.io/StAI/1.4/) | [Gizlilik politikası](https://sdertli.github.io/StAI/gizlilik/) | [Sorun bildir](https://github.com/sdertli/StAI/issues)
 
 ## Nasıl çalışır?
 
@@ -71,7 +71,7 @@ Her eylemin Sohbet ayarı vardır: her seferinde yeni sohbet, öteki eylemlerle 
 - Eklenti ilk açılışta hangi bilgileri kullandığını gösterir ve kabul etmeden çalışmaz.
 - Tüm sitelerde çalışma izni isteğe bağlıdır. Yalnızca ilk sağ tıkta açılan menü, seçim balonu ve eylem kısayolları için sorulur.
 
-Tamamı [gizlilik politikasında](https://zfdigital.com/ttl/gizlilik).
+Tamamı [gizlilik politikasında](https://sdertli.github.io/StAI/gizlilik/).
 
 ## Dil
 
