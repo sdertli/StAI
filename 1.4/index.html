@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Send to AI user guide</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="kilavuz.css" />
+  </head>
+  <body>
+    <header>
+      <img src="logo.svg" alt="" width="36" height="36" />
+      <h1>How to use Send to AI</h1>
+      <select id="ui-language" aria-label="Language / Dil">
+        <option value="en">English</option>
+        <option value="tr">Türkçe</option>
+      </select>
+      <button id="open-options" class="quiet" type="button" hidden>Open settings</button>
+    </header>
+
+    <main>
+      <section class="player" aria-label="Animated walkthrough">
+        <div class="side">
+          <ol id="steps"></ol>
+          <div class="controls">
+            <button id="toggle" class="quiet" type="button">Pause</button>
+            <button id="replay" class="quiet" type="button">Replay this step</button>
+          </div>
+        </div>
+        <div id="stage" role="img" aria-label=""></div>
+      </section>
+
+      <section class="try">
+        <h2>Now you try</h2>
+        <p id="try-hint" role="status">Select the sentence below with your mouse.</p>
+        <blockquote id="try-text"></blockquote>
+      </section>
+
+      <section class="facts">
+        <h2>Good to know</h2>
+        <dl>
+          <dt>Account</dt>
+          <dd>You don't need an API key. The extension uses your own account on the AI site; if you are not signed in, it keeps your text and types it after you sign in.</dd>
+          <dt>One chat or a new one</dt>
+          <dd>In the settings, every action has a Chat choice: a new chat every time, a chat shared with your other actions, or a chat of its own. New chat starts over whenever you like.</dd>
+          <dt>Chrome's menu</dt>
+          <dd>Right-click again while your actions are open, or hold Shift and right-click. When no text is selected, Chrome's menu opens as usual.</dd>
+          <dt>Privacy</dt>
+          <dd>The text you select is sent only when you choose an action, and only to the AI page you send it to. Your settings and the address of a chat you keep using stay in this browser.</dd>
+          <dt>If a shortcut doesn't work</dt>
+          <dd>Another program may be using the same keys. You can change them in Settings, under Shortcuts.</dd>
+          <dt>To come back to this page</dt>
+          <dd>Use the User guide link in the left menu of the settings.</dd>
+        </dl>
+        <p class="version">This guide covers version 1.4.</p>
+      </section>
+    </main>
+    <script type="module" src="kilavuz.js"></script>
+  </body>
+</html>

@@ -1,16 +1,16 @@
-<p align="center"><img src="gorseller/kapak.png" alt="TTL" width="100%"></p>
+<p align="center"><img src="gorseller/kapak.png" alt="Yapay Zekaya Gönder" width="100%"></p>
 
-# TTL - Text to LLM
+# Yapay Zekaya Gönder
 
 [English](README.md) | **Türkçe**
 
-TTL bir Chrome eklentisidir. Herhangi bir web sayfasında metni seç, sağ tıkla, ne istediğini seç. TTL metni isteğinle birlikte yapay zekâ sayfasına yazar ve gönderir. Kopyalamak, sekme değiştirmek ya da API anahtarı gerekmez.
+Yapay Zekaya Gönder bir Chrome eklentisidir, eski adı TTL - Text to LLM. Herhangi bir web sayfasında metni seç, sağ tıkla, ne istediğini seç. Eklenti metni isteğinle birlikte yapay zekâ sayfasına yazar ve gönderir. Kopyalamak, sekme değiştirmek ya da API anahtarı gerekmez.
 
-![Seçili metnin üstünde açılan TTL menüsü, Çevir seçili](gorseller/tr-1-menu.png)
+![Seçili metnin üstünde açılan menü, Çevir seçili](gorseller/tr-1-menu.png)
 
-**Kurulum:** TTL, Chrome Web Mağazası'nda incelemede. Yayınlanınca bağlantısı buraya eklenecek.
+**Kurulum:** [Chrome Web Mağazası](https://chromewebstore.google.com/detail/cfphfehgjibgbjaocpeddpncjihadcpj)
 
-[Kullanım kılavuzu](https://sdertli.github.io/ttl/1.3/) | [Gizlilik politikası](https://zfdigital.com/ttl/gizlilik) | [Sorun bildir](https://github.com/sdertli/ttl/issues)
+[Kullanım kılavuzu](https://sdertli.github.io/StAI/1.4/) | [Gizlilik politikası](https://zfdigital.com/ttl/gizlilik) | [Sorun bildir](https://github.com/sdertli/StAI/issues)
 
 ## Nasıl çalışır?
 
@@ -18,13 +18,15 @@ TTL bir Chrome eklentisidir. Herhangi bir web sayfasında metni seç, sağ tıkl
 2. Sağ tıkla, eylemi seç: Çevir, Özetle, Basitçe açıkla, Yazımı düzelt, Yanıt taslağı yaz ya da Doğruluğunu sorgula.
 3. Yanıt, kendi hesabınla açılan yapay zekâ sayfasında gelir.
 
+![Solda yazı, sağda gönderilen metin ve yanıtıyla yapay zekâ sohbeti](gorseller/tr-2-answer.png)
+
 Chrome'un kendi menüsü için yeniden sağ tıkla.
 
 ## Aynı metni başka bir yapay zekâya gönder
 
 Eylemler varsayılan yapay zekâna gider. İkinci bir görüş istersen yalnızca o metin için başkasını seç.
 
-![Başka yapay zekâ ile alt menüsü, Claude ve Özetle seçili](gorseller/tr-2-other-ai.png)
+![Başka yapay zekâ ile alt menüsü, Claude ve Çevir seçili](gorseller/tr-4-other-ai.png)
 
 ChatGPT, Claude, Gemini, Copilot, Grok, Perplexity, DeepSeek, Mistral ve Qwen ile çalışır. Listede olmayan bir sohbet sitesini adresini yazarak ekleyebilirsin.
 
@@ -32,13 +34,13 @@ ChatGPT, Claude, Gemini, Copilot, Grok, Perplexity, DeepSeek, Mistral ve Qwen il
 
 `Alt+Q` ile metni gör, 1-9 tuşlarıyla eylem seç ya da kendi isteğini yaz.
 
-![Bir yazının yanında açılan TTL penceresi, seçili metin ve eylem listesi görünüyor](gorseller/tr-3-window.png)
+![Bir yazının üstünde açılan pencere, seçili metin, yazılan soru ve eylem listesi görünüyor](gorseller/tr-5-window.png)
 
 ## Eylemleri kendine göre düzenle
 
 Her eylemin isteği, simgesi, kısayolu ve gideceği yapay zekâ ayrı ayarlanır. Sık kullandıklarını ana menüde, diğerlerini alt menüde tut. Ayarlar, kutuya tam olarak ne yazılacağını gösterir.
 
-![Ayarlar sayfasında Yanıt taslağı yaz eyleminin isteği düzenleniyor](gorseller/tr-4-settings.png)
+![Ayarlar sayfasında Yanıt taslağı yaz eyleminin isteği düzenleniyor](gorseller/tr-3-prompts.png)
 
 İstekte kullanılabilen değişkenler:
 
@@ -50,19 +52,23 @@ Her eylemin isteği, simgesi, kısayolu ve gideceği yapay zekâ ayrı ayarlanı
 | `{baslik}` | Sayfanın başlığı |
 | `{adres}` | Sayfanın adresi |
 
+## Tek sohbet ya da yenisi
+
+Her eylemin Sohbet ayarı vardır: her seferinde yeni sohbet, öteki eylemlerle ortak sohbet ya da kapatsan da süren, yalnızca o eyleme ait bir sohbet. **Yeni sohbet** baştan başlatır. Yalnızca sohbetin adresi, tarayıcında saklanır.
+
 ## Kısayollar
 
 | Tuşlar | Ne yapar |
 | --- | --- |
-| `Alt+Q` | TTL penceresini açar |
+| `Alt+Q` | Pencereyi açar |
 | `Alt+W` | Seçili metni varsayılan eylemle hemen gönderir |
 | Kendi tuşların | Ayarlar, Kısayollar bölümünden her eyleme ayrı tuş ata |
 
 ## Gizlilik
 
 - Seçtiğin metin yalnızca bir eylem seçtiğinde ve yalnızca seçtiğin yapay zekâ sitesine gider.
-- TTL'nin sunucusu yoktur. Metnin ve ayarların geliştiriciye gitmez.
-- TTL ilk açılışta hangi bilgileri kullandığını gösterir ve kabul etmeden çalışmaz.
+- Eklentinin sunucusu yoktur. Metnin ve ayarların geliştiriciye gitmez.
+- Eklenti ilk açılışta hangi bilgileri kullandığını gösterir ve kabul etmeden çalışmaz.
 - Tüm sitelerde çalışma izni isteğe bağlıdır. Yalnızca ilk sağ tıkta açılan menü, seçim balonu ve eylem kısayolları için sorulur.
 
 Tamamı [gizlilik politikasında](https://zfdigital.com/ttl/gizlilik).
@@ -73,6 +79,6 @@ Arayüz İngilizce ve Türkçedir. Chrome Türkçeyse Türkçe, değilse İngili
 
 ## Bu depo hakkında
 
-Burada animasyonlu kullanım kılavuzu (`1.1/`, `1.3/`), gizlilik politikasının bir kopyası (`gizlilik/`) ve bu sayfadaki görseller durur. Eklentinin kaynak kodu burada değildir.
+Burada animasyonlu kullanım kılavuzu (her sürüm için bir klasör), gizlilik politikasının bir kopyası (`gizlilik/`) ve bu sayfadaki görseller durur. Eklentinin kaynak kodu burada değildir.
 
-TTL bağımsız bir eklentidir. Adı geçen yapay zekâ hizmetleriyle bağlantısı yoktur, onlar tarafından onaylanmış ya da desteklenmiş değildir.
+Yapay Zekaya Gönder bağımsız bir eklentidir. Adı geçen yapay zekâ hizmetleriyle bağlantısı yoktur, onlar tarafından onaylanmış ya da desteklenmiş değildir.
