@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Send to AI</title>
+    <script>
+      // En yeni kılavuza götürür; sürüm listesi surumler.json dosyasında
+      fetch('surumler.json')
+        .then((response) => response.json())
+        .then((versions) => location.replace(versions.at(-1) + '/'));
+    </script>
+  </head>
+  <body>
+    <p><a href="1.4/">User guide / Kullanım kılavuzu</a></p>
+  </body>
+</html>
