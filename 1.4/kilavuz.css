@@ -751,6 +751,107 @@ h2 {
   opacity: 1;
 }
 
+/* ---------- ayarlar ---------- */
+
+.to-settings {
+  padding-block: 40px 0;
+}
+
+/* Logodaki gibi: mavi zemin, sarı iş. Açık ve koyu görünümde aynı kalır. */
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 32px;
+  align-items: center;
+  padding: 30px 36px;
+  border-radius: 14px;
+  background: #2a3ce0;
+  color: #fff;
+}
+
+.panel h2 {
+  font-size: 30px;
+}
+
+.panel p {
+  margin: 0;
+  font-size: 17.5px;
+}
+
+#open-options {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 76px;
+  padding: 0 38px 3px;
+  border: 0;
+  border-radius: 12px;
+  background: #ffe14a;
+  color: #16183a;
+  font: 700 25px/1.2 var(--display);
+  letter-spacing: -0.01em;
+}
+
+#open-options:hover {
+  background: #fff;
+}
+
+#open-options:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.sliders {
+  flex: none;
+  width: 1.2em;
+  height: 1.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+
+#settings-help {
+  grid-column: 1 / -1;
+}
+
+#settings-help p:first-child {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff59;
+  line-height: 1.75;
+}
+
+#settings-help p + p {
+  margin-top: 8px;
+}
+
+#settings-help img,
+#settings-help .key {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: 0 2px;
+  border-radius: 7px;
+  vertical-align: middle;
+}
+
+#settings-help img {
+  outline: 1.5px solid #fff;
+}
+
+#settings-help .key {
+  background: #fff;
+  color: #16183a;
+}
+
+#settings-help a {
+  color: inherit;
+  font-weight: 650;
+}
+
 /* ---------- deneme ---------- */
 
 .try {
@@ -847,6 +948,22 @@ blockquote {
 
   .set-row:has(.select) {
     flex-wrap: wrap;
+  }
+
+  .panel {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 24px 20px;
+  }
+
+  .panel h2 {
+    font-size: 25px;
+  }
+
+  #open-options {
+    margin-top: 20px;
+    min-height: 68px;
+    padding-inline: 20px;
+    font-size: 22px;
   }
 
   blockquote {

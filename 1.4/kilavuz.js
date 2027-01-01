@@ -36,11 +36,12 @@ function h(tag, className = '', ...children) {
 // ---------------------------------------------------------------- sayfanın dili
 
 document.documentElement.lang = UI;
-const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
-while (walker.nextNode()) {
-  const text = walker.currentNode.data.trim();
-  if (Object.hasOwn(TR, text)) walker.currentNode.data = t(text);
+function translate(node) {
+  const text = node.data.trim();
+  if (Object.hasOwn(TR, text)) node.data = t(text);
 }
+const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
+while (walker.nextNode()) translate(walker.currentNode);
 document.querySelector('.player').setAttribute('aria-label', t('Animated walkthrough'));
 $('ui-language').value = UI;
 $('ui-language').addEventListener('change', () => {
@@ -612,6 +613,32 @@ $('toggle').addEventListener('click', () => {
 });
 $('replay').addEventListener('click', () => show(current, { still: false }));
 
+// ---------------------------------------------------------------- ayarlar
+
+// Web sayfası ayarları kendisi açamaz, eklentiden ister. Eklenti 1.4.1'den beri yanıt veriyor;
+// yanıt yoksa (eski sürüm ya da eklenti kurulu değil) yolu düğmenin altında anlatırız.
+const STORE_ID = 'cfphfehgjibgbjaocpeddpncjihadcpj';
+const EXTENSION = /^[a-p]{32}$/.test(param('eklenti', '')) ? param('eklenti') : STORE_ID;
+
+function askExtension() {
+  const runtime = globalThis.chrome?.runtime;
+  if (!runtime?.sendMessage) return Promise.resolve(false);
+  return new Promise((resolve) => {
+    setTimeout(resolve, 3000, false);
+    runtime.sendMessage(EXTENSION, { type: 'openOptions' }, (opened) => resolve(!runtime.lastError && opened === true));
+  });
+}
+
+$('open-options').addEventListener('click', async () => {
+  const help = $('settings-help');
+  if (await askExtension()) return help.replaceChildren();
+  const steps = $('settings-steps').content.cloneNode(true);
+  const texts = document.createTreeWalker(steps, NodeFilter.SHOW_TEXT);
+  while (texts.nextNode()) translate(texts.currentNode);
+  steps.querySelector('img').alt = t('Send to AI');
+  help.replaceChildren(steps);
+});
+
 // ---------------------------------------------------------------- deneme
 
 const practice = $('try-text');
@@ -638,12 +665,6 @@ practice.addEventListener('contextmenu', () => {
 });
 
 // ---------------------------------------------------------------- açılış
-
-const runtime = globalThis.chrome?.runtime;
-if (runtime?.openOptionsPage) {
-  $('open-options').hidden = false;
-  $('open-options').addEventListener('click', () => runtime.openOptionsPage());
-}
 
 drawSteps();
 show(0);

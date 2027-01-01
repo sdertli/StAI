@@ -15,7 +15,6 @@
         <option value="en">English</option>
         <option value="tr">Türkçe</option>
       </select>
-      <button id="open-options" class="quiet" type="button" hidden>Open settings</button>
     </header>
 
     <main>
@@ -29,6 +28,34 @@
         </div>
         <div id="stage" role="img" aria-label=""></div>
       </section>
+
+      <section class="to-settings">
+        <div class="panel">
+          <div>
+            <h2>Set it up your way</h2>
+            <p>Choose your actions, language, shortcuts and the AI site you use.</p>
+          </div>
+          <button id="open-options" type="button">
+            <svg class="sliders" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9" /><circle cx="15" cy="7" r="2" /><circle cx="9" cy="17" r="2" /></svg>
+            <span>Open settings</span>
+          </button>
+          <div id="settings-help" role="status"></div>
+        </div>
+      </section>
+
+      <template id="settings-steps">
+        <p>
+          <span>Settings could not be opened from this page. Click the</span>
+          <img src="logo.svg" alt="Send to AI" width="24" height="24" />
+          <span>icon at the top right of Chrome, then the</span>
+          <span class="key"><svg class="sliders" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9" /><circle cx="15" cy="7" r="2" /><circle cx="9" cy="17" r="2" /></svg></span>
+          <span>button in the window that opens. If you don't see the icon, it is under the puzzle piece.</span>
+        </p>
+        <p>
+          <span>Don't have the extension yet?</span>
+          <a href="https://chromewebstore.google.com/detail/cfphfehgjibgbjaocpeddpncjihadcpj">Add it from the Chrome Web Store</a>
+        </p>
+      </template>
 
       <section class="try">
         <h2>Now you try</h2>
