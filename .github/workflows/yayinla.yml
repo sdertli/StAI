@@ -32,6 +32,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
+      # Tarayıcı her dosyayı ayrı ayrı 10 dakika saklar; sayfa yenilenince yeni sayfa eski stil ve kodla
+      # karışabiliyordu. Adreslere yayının damgası eklenince her sayfa kendi dosyalarını ister.
+      - name: Dosya adreslerine yayın damgası ekle
+        shell: bash
+        run: |
+          sed -i -E "s/\"kilavuz\.(css|js)\"/\"kilavuz.\1?v=${GITHUB_SHA::8}\"/" 1.*/index.html
+          sed -i -E "s/'\.\/metinler\.js'/'.\/metinler.js?v=${GITHUB_SHA::8}'/" 1.*/kilavuz.js
+          for sayfa in 1.*/index.html; do
+            [ "$(grep -c "?v=${GITHUB_SHA::8}" "$sayfa")" = 2 ] || { echo "Damga eksik: $sayfa"; exit 1; }
+          done
+          if grep -n "metinler\.js'" 1.*/kilavuz.js; then echo "Damga eksik: metinler.js"; exit 1; fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .
